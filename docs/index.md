@@ -62,6 +62,9 @@ Three products that work together: learn the tradecraft, simulate it, then valid
   </a>
 </div>
 
+!!! tip "Looking for 5 testers"
+    We want 5 people to install DetectOps OS on real hardware or a VM we don't control and tell us what breaks. [Join the call on GitHub Discussions →](https://github.com/offsec-ttps/DetectOps-OS/discussions/1)
+
 ---
 
 ## 🧰 Open-Source Tools

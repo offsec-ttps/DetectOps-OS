@@ -8,6 +8,8 @@
 
 <p align="center"><a href="https://docs.rusecure.in/"><b>📖 Read the full documentation →</b></a></p>
 
+> **Looking for 5 testers.** We want 5 people to install DetectOps OS on real hardware or a VM we don't control and tell us what breaks. [Join the call →](https://github.com/offsec-ttps/DetectOps-OS/discussions/1)
+
 ---
 
 ## What is DetectOps-OS?
