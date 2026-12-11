@@ -20,10 +20,6 @@ only makes sense on a target you provide.
     package installed that way gets silently purged by Debian Installer's
     own post-install cleanup.)
 
-!!! info "Prelude Operator is commercial software"
-    It requires your own free-tier signup at [prelude.org](https://prelude.org)
-    — it can't legally be pre-bundled.
-
 !!! info "Windows-only tools are staged as zip files"
     Mimikatz, PingCastle, AD Explorer, PEStudio, and the Sysinternals suite
     (Autoruns, Process Monitor, Process Explorer, TCPView) live under

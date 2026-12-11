@@ -62,6 +62,6 @@ Nothing in DetectOps needs internet access to run, unless a tool's page says
 otherwise. A handful of items are intentionally **staged, not pre-pulled** —
 heavy SIEM servers (Elastic, OpenSearch, Wazuh, Graylog, Arkime) ship as
 `docker-compose.yml` files instead of multi-GB images, and a couple of tools
-need a one-time account signup (Splunk, Prelude Operator) that can't legally
+need a one-time account signup (Splunk) that can't legally
 or technically be bundled. See [Limitations & Manual Steps](limitations.md)
 for the full list.

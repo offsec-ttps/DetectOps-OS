@@ -21,6 +21,10 @@ python3 server.py --insecure   # or: start-caldera, or menu → 1
     browse to `http://<vm-ip>:8888` — red/blue credentials print to the console on first start
 
 
+!!! note
+    the VueJS magma UI is already built at ISO-build time (`plugins/magma/dist/`) — add `--build` back to the command above only if you modify plugins/UI source and need to rebuild it
+
+
 ## Reference
 
 [https://github.com/apache/caldera](https://github.com/apache/caldera)

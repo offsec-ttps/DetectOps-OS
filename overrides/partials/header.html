@@ -1,0 +1,54 @@
+{#- RuSecure header: logo · product switcher · centered search · links · CTA · theme toggle -#}
+<header class="md-header md-header--shadow rs-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="{{ lang.t('header') }}">
+    <label class="md-header__button md-icon" for="__drawer">
+      {% include ".icons/material/menu.svg" %}
+    </label>
+    <a href="{{ config.site_url | d(nav.homepage.url, true) if not page else nav.homepage.url | url }}" title="{{ config.site_name | e }}" class="rs-brand" aria-label="{{ config.site_name }}" data-md-component="logo">
+      <img src="{{ config.theme.logo | url }}" alt="">
+      <span>RuSecure</span>
+    </a>
+
+    {%- set purl = page.url if page else "" -%}
+    {%- set ns = namespace(current="Home", len=0) -%}
+    {%- for group in config.extra.products -%}{%- for p in group.links -%}
+      {%- if p.url and purl.startswith(p.url) and p.url|length > ns.len -%}{%- set ns.current = p.name -%}{%- set ns.len = p.url|length -%}{%- endif -%}
+    {%- endfor -%}{%- endfor -%}
+    {%- if purl.startswith("tools/") or purl in ["getting-started/","troubleshooting/","limitations/"] -%}{%- set ns.current = "DetectOps OS" -%}{%- endif -%}
+    <details class="rs-switcher">
+      <summary>{{ ns.current }} {% include ".icons/material/chevron-down.svg" %}</summary>
+      <div class="rs-switcher__menu">
+        {% for group in config.extra.products %}
+          <div class="rs-switcher__group">{{ group.group }}</div>
+          {% for p in group.links %}
+            <a href="{{ p.url | url }}"{% if ns.current == p.name %} class="is-active"{% endif %}>{{ p.name }}</a>
+          {% endfor %}
+        {% endfor %}
+      </div>
+    </details>
+
+    <div class="rs-header__search">
+      {% if "material/search" in config.plugins %}
+        <label class="md-header__button md-icon" for="__search">
+          {% include ".icons/material/magnify.svg" %}
+        </label>
+        {% include "partials/search.html" %}
+      {% endif %}
+    </div>
+
+    <div class="rs-header__actions">
+      {% for l in config.extra.header_links %}
+        <a class="rs-header__link" href="{{ l.url }}">{{ l.name }}</a>
+      {% endfor %}
+      {% if config.extra.cta %}
+        <a class="rs-header__cta" href="{{ config.extra.cta.url | url }}">{{ config.extra.cta.name }} {% include ".icons/material/chevron-right.svg" %}</a>
+      {% endif %}
+      {% if config.theme.palette and not config.theme.palette is mapping %}
+        {% include "partials/palette.html" %}
+      {% endif %}
+    </div>
+    {% if config.theme.palette and not config.theme.palette is mapping %}
+      {% include "partials/javascripts/palette.html" %}
+    {% endif %}
+  </nav>
+</header>

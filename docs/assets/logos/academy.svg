@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="academy">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="p" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#3b82f6" stroke-opacity="0.08"/>
+    </pattern>
+  </defs>
+  <rect width="320" height="200" fill="#0d0d14"/>
+  <rect width="320" height="200" fill="url(#p)"/>
+  <rect width="320" height="200" fill="url(#g)"/>
+  <g transform="translate(115 55) scale(3.75)"><path d="M12 3 1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17z" fill="#3b82f6"/></g>
+</svg>

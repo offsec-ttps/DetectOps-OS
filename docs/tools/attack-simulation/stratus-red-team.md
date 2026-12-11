@@ -13,8 +13,15 @@ DataDog's granular attack-technique emulation for AWS/Azure/GCP/K8s.
 ## How to run
 
 ```bash
-stratus detonate aws.credential-access.ec2-get-password-data
+stratus list                                              # browse available techniques
+stratus warmup aws.credential-access.ec2-get-password-data    # set up prerequisite infra
+stratus detonate aws.credential-access.ec2-get-password-data  # execute the technique
+stratus cleanup aws.credential-access.ec2-get-password-data   # tear down what warmup/detonate created
 ```
+
+!!! warning "Manual step required"
+    calls real cloud provider APIs — nothing is bundled. Configure credentials for whichever provider a technique targets first (`aws configure` / `az login` / `gcloud auth login`) — a cloud account with the target service enabled is a hard prerequisite, not optional.
+
 
 ## Reference
 

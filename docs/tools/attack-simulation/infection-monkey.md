@@ -1,6 +1,6 @@
 # Infection Monkey
 
-<span class="cat-badge" style="background:#D9724C">manual</span>
+<span class="cat-badge" style="background:#D9724C">appimage</span>
 
 Guardicore's automated breach-and-attack-simulation platform.
 
@@ -8,18 +8,16 @@ Guardicore's automated breach-and-attack-simulation platform.
 
 ## Location
 
-`/opt/detectops/attack-simulation/infection-monkey` · see `RUN-README.txt`
+`/opt/detectops/attack-simulation/infection-monkey-appimage`
 
 ## How to run
 
 ```bash
-sudo docker pull mongo:6.0 && sudo docker pull infectionmonkey/monkey-island:latest
-sudo docker run --name monkey-mongo --network=host --volume monkey-db:/data/db --detach mongo:6.0
-# then start Monkey Island per docs/content/setup/docker.md (step 3) in the vendored repo
+infection-monkey   # launches the bundled v2.3.0 AppImage — fully offline, no docker/internet needed
 ```
 
-!!! warning "Manual step required"
-    no docker-compose.yml ships for a production deploy — it's a plain `docker run` sequence; pulls container images, needs internet the first time only
+!!! note
+    a source clone is also kept at `/opt/detectops/attack-simulation/infection-monkey` with a docker-based `RUN-README.txt` as a fallback if you want a newer version than the bundled AppImage — that path needs internet to pull images.
 
 
 ## Reference

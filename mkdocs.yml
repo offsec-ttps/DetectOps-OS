@@ -1,28 +1,31 @@
-site_name: DetectOps Documentation
+site_name: RuSecure Documentation
 site_description: >-
-  A Debian 12 (bookworm) live-build Detection Engineering OS — 94 tools across
-  10 categories, fully offline-capable after install.
-site_author: DetectOps
+  Official documentation hub for RuSecure security products, OS builds, and
+  open-source tools — Know the Attack Before You Face It.
+site_author: RuSecure
 site_url: https://docs.rusecure.in/
 
 repo_url: https://github.com/offsec-ttps/DetectOps-OS
-repo_name: DetectOps-OS
+repo_name: offsec-ttps/DetectOps-OS
 edit_uri: edit/main/docs/
+
+copyright: "Copyright &copy; 2026 RuSecure — Know the Attack Before You Face It."
 
 theme:
   name: material
+  custom_dir: overrides
+  logo: assets/logo/rusecure-mark.png
+  favicon: assets/logo/favicon-mark.png
   palette:
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
+    - scheme: slate
       primary: black
-      accent: teal
+      accent: deep purple
       toggle:
         icon: material/weather-sunny
         name: Switch to light mode
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
+    - scheme: default
       primary: black
-      accent: teal
+      accent: deep purple
       toggle:
         icon: material/weather-night
         name: Switch to dark mode
@@ -34,9 +37,6 @@ theme:
   features:
     - navigation.instant
     - navigation.tracking
-    - navigation.tabs
-    - navigation.tabs.sticky
-    - navigation.sections
     - navigation.top
     - navigation.footer
     - navigation.indexes
@@ -48,6 +48,38 @@ theme:
 
 extra_css:
   - stylesheets/extra.css
+  - stylesheets/rusecure-hub.css
+
+extra_javascript:
+  - javascripts/rusecure.js
+
+extra:
+  cta:
+    name: Contact Us
+    url: contact/
+  header_links:
+    - name: GitHub
+      url: https://github.com/offsec-ttps
+  products:
+    - group: Docs
+      links:
+        - {name: Home, url: ""}
+    - group: DetectOps Suite
+      links:
+        - {name: DetectOps, url: detectops/}
+        - {name: DetectOps OS, url: detectops-os/}
+        - {name: DetectOps Toolkit, url: detectops-toolkit/}
+    - group: Open Source
+      links:
+        - {name: rtlab, url: open-source/rtlab/}
+        - {name: DetectOps Platform, url: open-source/detectops-platform/}
+    - group: Platforms
+      links:
+        - {name: CyberGeoOps, url: platforms/cybergeoops/}
+        - {name: BreakPoint Labs, url: platforms/breakpoint-labs/}
+        - {name: BharatKavach, url: platforms/bharatkavach/}
+        - {name: RuSecure Academy, url: platforms/academy/}
+        - {name: RuSecure Books, url: platforms/books/}
 
 markdown_extensions:
   - admonition
@@ -55,6 +87,7 @@ markdown_extensions:
   - md_in_html
   - tables
   - footnotes
+  - def_list
   - toc:
       permalink: true
   - pymdownx.details
@@ -73,9 +106,15 @@ plugins:
 
 nav:
   - Home: index.md
-  - Getting Started: getting-started.md
-  - Troubleshooting: troubleshooting.md
-  - Tools:
+  - DetectOps:
+    - Overview: detectops/index.md
+    - Multi-SIEM Rule Shipping: detectops/siem-shipping.md
+    - Simulation & ATT&CK Coverage: detectops/simulation-coverage.md
+  - DetectOps OS:
+    - Overview: detectops-os/index.md
+    - Getting Started: getting-started.md
+    - Troubleshooting: troubleshooting.md
+    - Tools:
       - Attack Simulation:
         - Overview: tools/attack-simulation/index.md
         - CALDERA: tools/attack-simulation/caldera.md
@@ -88,7 +127,6 @@ nav:
         - Infection Monkey: tools/attack-simulation/infection-monkey.md
         - Stratus Red Team: tools/attack-simulation/stratus-red-team.md
         - Metasploit Framework: tools/attack-simulation/metasploit-framework.md
-        - Prelude Operator: tools/attack-simulation/prelude-operator.md
         - Leonidas: tools/attack-simulation/leonidas.md
         - msInvader: tools/attack-simulation/msinvader.md
         - "RedCloudOS Goat Labs": tools/attack-simulation/vulnerable-cloudk8sci-cd-labs-redcloudos-goat-set.md
@@ -190,4 +228,21 @@ nav:
         - SQLMap / Nikto: tools/security-utilities/sqlmap-nikto.md
         - John the Ripper / Hashcat: tools/security-utilities/john-the-ripper-hashcat.md
         - Hydra: tools/security-utilities/hydra.md
-  - Limitations & Manual Steps: limitations.md
+    - Limitations & Manual Steps: limitations.md
+  - DetectOps Toolkit:
+    - Overview: detectops-toolkit/index.md
+    - LOTL & Offensive Commands: detectops-toolkit/lotl-commands.md
+    - Detection Logic & Telemetry: detectops-toolkit/detection-telemetry.md
+  - rtlab: open-source/rtlab.md
+  - DetectOps Platform: open-source/detectops-platform.md
+  - CyberGeoOps: platforms/cybergeoops.md
+  - BreakPoint Labs: platforms/breakpoint-labs.md
+  - BharatKavach: platforms/bharatkavach.md
+  - RuSecure Academy: platforms/academy.md
+  - RuSecure Books: platforms/books.md
+  - Contact Us: contact.md
+  - Resources:
+    - Overview: resources/index.md
+    - Product Catalog: tools-suite/index.md
+    - Responsible Use: resources/responsible-use.md
+    - Adding a Product or Tool: tools-suite/adding-a-product.md

@@ -70,7 +70,7 @@ YAML parser module Invoke-AtomicRedTeam depends on to read atomic test definitio
 
 <span class="cat-badge" style="background:#D9724C">.net src</span>
 
-C#/PowerShell adversary simulation, normally compiled fresh per engagement.
+C#/PowerShell adversary simulation for Windows Active Directory environments — runs on the Windows target, not this host.
 
 </div>
 
@@ -78,7 +78,7 @@ C#/PowerShell adversary simulation, normally compiled fresh per engagement.
 
 ### [Infection Monkey](infection-monkey.md)
 
-<span class="cat-badge" style="background:#D9724C">manual</span>
+<span class="cat-badge" style="background:#D9724C">appimage</span>
 
 Guardicore's automated breach-and-attack-simulation platform.
 
@@ -106,21 +106,11 @@ Installed system-wide via Rapid7's own installer, fully baked in.
 
 <div class="tool-card" markdown="1">
 
-### [Prelude Operator](prelude-operator.md)
-
-<span class="cat-badge" style="background:#D9724C">n/a</span>
-
-Commercial BAS tool — free tier requires a Prelude account, so it isn't pre-bundled.
-
-</div>
-
-<div class="tool-card" markdown="1">
-
 ### [Leonidas](leonidas.md)
 
 <span class="cat-badge" style="background:#D9724C">redcloudos</span> <span class="new-badge">NEW</span>
 
-Automated cloud attack simulation with matching detection use cases, deployed as an AWS Lambda pipeline.
+Automated cloud attack simulation with matching detection use cases, deployed as an AWS Lambda pipeline — or run locally as a Flask API for development.
 
 </div>
 
@@ -140,7 +130,7 @@ Simulates post-compromise M365/Entra ID adversary techniques (mailbox rules, for
 
 <span class="cat-badge" style="background:#D9724C">lab / billable</span> <span class="new-badge">NEW</span>
 
-11 intentionally-vulnerable environments cloned as editable source: AzureGoat, AWSGoat, GCPGoat, EntraGoat, CloudGoat, CloudFoxable, Kubernetes Goat, EKS Goat, TerraGoat, CI/CD Goat, GitHub Actions Goat.
+Hands-on practice labs you deploy and attack locally to train against, not an adversary-simulation tool — 11 intentionally-vulnerable environments cloned as editable source: AzureGoat, AWSGoat, GCPGoat, EntraGoat, CloudGoat, CloudFoxable, Kubernetes Goat, EKS Goat, TerraGoat, CI/CD Goat, GitHub Actions Goat.
 
 </div>
 

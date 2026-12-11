@@ -47,7 +47,6 @@ REFERENCE_URLS = {
     "infection-monkey": "https://github.com/guardicore/monkey",
     "stratus-red-team": "https://github.com/DataDog/stratus-red-team",
     "metasploit-framework": "https://github.com/rapid7/metasploit-framework",
-    "prelude-operator": "https://www.prelude.org/",
     "leonidas": "https://github.com/ReversecLabs/leonidas",
     "msinvader": "https://github.com/mvelazc0/msInvader",
     "vulnerable-cloudk8sci-cd-labs-redcloudos-goat-set": "https://github.com/RedCloudOS/vm-packages",
